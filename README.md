@@ -6,7 +6,7 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
-## Multiplayer Preview 08
+## Multiplayer Preview 09
 
 For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
 
@@ -33,6 +33,11 @@ For the new connection and gallery controls, download the latest ZIP. Extract it
 - **P** then **X** opens the [season tier track](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaTiers.png) for each ranked playlist. Earn XP from verified results and first map wins. The example uses sample stats.
 - **Z** then **D** opens the tactical map. Use **L** to anchor a pin and select another to [check a sightline](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaSight.png). **C** changes height. This is an estimate based on static cover.
 - Ready counts represent one joinable room per playlist. The game checks connection times again after setup.
+
+- **U** opens the [queue board](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaQueues.png). Select a human playlist, use **L** to choose balanced or lowest-ping matching and select **Search**. **F5** refreshes availability.
+- Select a new ranked result under **P** and use **V** to review its [score graph](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaCurve.png). Each competitive award adds 15 season XP. The screenshots show sample activity and scores.
+- In the tactical model (**Z**, then **D**), press **V** to filter structures by height. Hidden structures still affect sightline estimates.
+- Duel hosts can use a second existing relay connection for live snapshots when its measured route is faster.
 
 ## Play
 
