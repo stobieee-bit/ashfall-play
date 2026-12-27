@@ -2,7 +2,7 @@
 
 **[Download for Windows x64](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/Ashfall-Windows.zip)** · [Release notes and checksum](https://github.com/stobieee-bit/ashfall-play/releases/latest)
 
-**Public matchmaking is offline.** Local games and ranked bots work now. When the public relay is available, the game will look it up automatically. No private invite is included.
+**Public matchmaking is live.** The Windows game finds the relay automatically. No private invite or developer PC is required. If the lobby shows offline after a service change, wait five minutes and reopen the game. The first search after idle time may take a moment while the free host wakes. If the monthly usage allowance runs out, online service pauses until the reset. Local play stays available.
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
@@ -12,7 +12,7 @@ Extract the entire ZIP to a writable folder and open **Ashfall.exe**. Keep **Ash
 
 - Select **Start local match** or **Ranked bots** to play offline.
 - Switch between a map photo and its tactical plan with **T**. Open settings with **F10**.
-- Once the service is online, choose Social or Ranked with **Y**, then click the same team size as your friends. **1**, **2**, **4** and **8** are shortcuts. Matchmaking is public and does not reserve party slots.
+- Choose Social or Ranked with **Y**, then click the same team size as your friends. **1**, **2**, **4** and **8** are shortcuts. Matchmaking is public and does not reserve party slots.
 
 | Playlist | Players | Score | Time |
 | --- | --- | --- | --- |
