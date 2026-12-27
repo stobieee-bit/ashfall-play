@@ -6,7 +6,7 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
-## Multiplayer Preview 05
+## Multiplayer Preview 06
 
 For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
 
@@ -21,6 +21,10 @@ For the new connection and gallery controls, download the latest ZIP. Extract it
 - **V** in the gallery switches to a [second camera](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaVista.png) on every map. **C** hides or restores controls. Click the strip along the bottom to jump to a map.
 - **R** in the competitive record opens scorecards for the last ten verified games per playlist, beginning with Preview 05. Select an outcome to view the score, rating change and team gap. Wins against a stronger team earn an extra point per 150 SR of disadvantage, capped at four. **Queue after result** waits for verification.
 - In connection settings, **H** toggles guest latency, jitter and update gaps. Compatible players can automatically retry a failed direct connection once. Preferences reset when the game closes.
+
+- In the gallery, use **D** for the [3D arena model](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaSurvey.png). Rotate with the wheel or arrows, filter markers with **F**, change elevation with **T**, and reset with **Home**. **B** in the gallery opens a [side-by-side comparison](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaCompare.png). Use **X** or the wheel for zoom.
+- **M** in your online record displays [map mastery](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaMastery.png). The server tracks arenas played, victories and clutch wins separately for each playlist, including available results from Preview 05. A clutch win has a margin of 1–3 points in infantry or 1–6 in Big Team Battle. Select a map and press **Z** to scout.
+- In Ranked, **Q** joins the suggested team size or checks queue activity. Automatic matching now considers the response time of gameplay connections.
 
 ## Play
 
@@ -37,4 +41,4 @@ Extract the entire ZIP to a writable folder and open **Ashfall.exe**. Keep **Ash
 
 Online games wait for a full human roster before countdown. The first player hosts the simulation and needs to stay connected. The service pairs players and relays gameplay. Online ranked play is experimental. Each size has its own level from 1 to 50. All participants must confirm the same final scores automatically for ratings to update. Leaving early can void the result.
 
-Your player key and local saves live in **Ashfall/Saved**. Keep that folder private and preserve it when updating. The ladder stores a hashed identifier and your rating, matches, wins, peak rating, win streaks, most recent rating change, close wins, best gain and ten recent results with scores, maps and team rating gaps. There is no account recovery. Share the download link rather than a copy you have played from.
+Your player key and local saves live in **Ashfall/Saved**. Keep that folder private and preserve it when updating. The ladder stores a hashed identifier and your rating, matches, wins, peak rating, win streaks, most recent rating change, close wins, best gain and map mastery and ten recent results with scores, maps and team rating gaps. There is no account recovery. Share the download link rather than a copy you have played from.
