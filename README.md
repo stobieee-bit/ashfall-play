@@ -6,7 +6,7 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
-## Multiplayer Preview 07
+## Multiplayer Preview 08
 
 For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
 
@@ -29,6 +29,10 @@ For the new connection and gallery controls, download the latest ZIP. Extract it
 - Select a marker in the 3D model or use **Up** and **Down**, then press **X** to [measure both starts](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaRange.png). Lines show straight distances, so cover and ramps can change actual travel time. In photo comparison, move the divider with **A** and **S**.
 - Press **P**, then **H** for [competitive awards](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaHonours.png). Earn four tiers in each human playlist for upsets, comebacks and one-point wins.
 - The Windows game compares connections before joining. Both players still need to opt in to direct play. Direct recovery now also handles a lost return path.
+
+- **P** then **X** opens the [season tier track](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaTiers.png) for each ranked playlist. Earn XP from verified results and first map wins. The example uses sample stats.
+- **Z** then **D** opens the tactical map. Use **L** to anchor a pin and select another to [check a sightline](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaSight.png). **C** changes height. This is an estimate based on static cover.
+- Ready counts represent one joinable room per playlist. The game checks connection times again after setup.
 
 ## Play
 
