@@ -6,7 +6,7 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
-## Multiplayer Preview 06
+## Multiplayer Preview 07
 
 For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
 
@@ -25,6 +25,10 @@ For the new connection and gallery controls, download the latest ZIP. Extract it
 - In the gallery, use **D** for the [3D arena model](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaSurvey.png). Rotate with the wheel or arrows, filter markers with **F**, change elevation with **T**, and reset with **Home**. **B** in the gallery opens a [side-by-side comparison](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaCompare.png). Use **X** or the wheel for zoom.
 - **M** in your online record displays [map mastery](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaMastery.png). The server tracks arenas played, victories and clutch wins separately for each playlist, including available results from Preview 05. A clutch win has a margin of 1–3 points in infantry or 1–6 in Big Team Battle. Select a map and press **Z** to scout.
 - In Ranked, **Q** joins the suggested team size or checks queue activity. Automatic matching now considers the response time of gameplay connections.
+
+- Select a marker in the 3D model or use **Up** and **Down**, then press **X** to [measure both starts](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaRange.png). Lines show straight distances, so cover and ramps can change actual travel time. In photo comparison, move the divider with **A** and **S**.
+- Press **P**, then **H** for [competitive awards](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaHonours.png). Earn four tiers in each human playlist for upsets, comebacks and one-point wins.
+- The Windows game compares connections before joining. Both players still need to opt in to direct play. Direct recovery now also handles a lost return path.
 
 ## Play
 
