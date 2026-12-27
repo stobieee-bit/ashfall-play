@@ -6,13 +6,16 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
-## Multiplayer Preview 03
+## Multiplayer Preview 04
 
 For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
 
 - **N** opens connection settings. **Relay only** is the default. Both host and guest must opt in for an encrypted direct link. This shares network addresses with the paired player and uses Cloudflare STUN. Railway stays connected as a fallback. If the link is blocked or one player lacks direct support, the game continues through the relay.
-- **Z** opens the [map gallery](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaGallery.png). Use the arrows or buttons to explore all 24 maps. Press **T** for scouting tips and the map overlay, or hide them for a clean view.
+- **Z** opens the full-HD [map gallery](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaGallery.png). Use the arrows or buttons to explore all 24 maps. **G** opens the [map index](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaAtlas.png). Scroll to turn pages or use **F** to filter by map size. Press **T** for scouting tips and the map overlay, or hide them for a clean view.
 - Hover or focus a [ranked playlist](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaOnline.png) to see wins, last rating change, peak rating and win streaks. Peaks and streaks start tracking with Preview 03. Close defeats cost less rating. New ranked hosts reserve seats using team size and skill. Windows clients use a threaded relay connection with automatic fallback during connection setup.
+
+- **P** opens the [competitive record](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaSeason.png) for all four sizes. Recent results, best SR gain and close wins start tracking with Preview 04. Wait for the score verification message to clear before leaving a ranked game.
+- **F5** refreshes queue activity. Counts are a snapshot of players waiting and playing. The free service can sleep when idle.
 
 ## Play
 
@@ -29,4 +32,4 @@ Extract the entire ZIP to a writable folder and open **Ashfall.exe**. Keep **Ash
 
 Online games wait for a full human roster before countdown. The first player hosts the simulation and needs to stay connected. The service pairs players and relays gameplay. Online ranked play is experimental. Each size has its own level from 1 to 50. All participants must confirm the same final scores automatically for ratings to update. Leaving early can void the result.
 
-Your player key and local saves live in **Ashfall/Saved**. Keep that folder private and preserve it when updating. The ladder stores a hashed identifier and your rating, matches, wins, peak rating, win streaks and most recent rating change. There is no account recovery. Share the download link rather than a copy you have played from.
+Your player key and local saves live in **Ashfall/Saved**. Keep that folder private and preserve it when updating. The ladder stores a hashed identifier and your rating, matches, wins, peak rating, win streaks most recent rating change, last ten outcomes, close wins and best rating gain. There is no account recovery. Share the download link rather than a copy you have played from.
