@@ -6,6 +6,14 @@
 
 ![Ashfall lobby and battleground preview](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaFront.png)
 
+## Multiplayer Preview 02
+
+For the new connection and gallery controls, download the latest ZIP. Extract it to a new folder. With the game closed, copy your old **Ashfall/Saved** folder into the new copy to retain your online player key, settings and local progress.
+
+- **N** opens connection settings. **Relay only** is the default. Both host and guest must opt in for an encrypted direct link. This shares network addresses with the paired player and uses Cloudflare STUN. Railway stays connected as a fallback. If the link is blocked or one player uses the older build, the game continues through the relay.
+- **Z** opens the [map gallery](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaGallery.png). Use the arrow keys or buttons to explore the maps.
+- Hover or focus a [ranked playlist](https://github.com/stobieee-bit/ashfall-play/releases/latest/download/ArenaOnline.png) to see wins, rating and progress to the next level. Close defeats cost less rating. Matchmaking now considers skill across the waiting roster.
+
 ## Play
 
 Extract the entire ZIP to a writable folder and open **Ashfall.exe**. Keep **Ashfall-Public.txt** beside the game. This is an unsigned development build. No Unreal editor or standalone server installation is needed.
